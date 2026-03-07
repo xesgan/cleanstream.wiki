@@ -42,4 +42,32 @@
 [![Ver demo](preview.png)](https://github.com/user-attachments/assets/ce9c27bc-7793-438d-b78f-87ebd68b1453)
 > Acceso mediante email y contraseña.
 
+## Interfaz de usuario
+
+### Configuración para realizar descargas
+
+1. Edit --> Preferences.
+<img width="320" height="72" alt="image" src="https://github.com/user-attachments/assets/a7e86cef-819d-4570-9c17-de176abe1b2b" />
+
+2. Preferences --> Binaries (campos obligatórios):
+* > yt-dlp: Indicar la ruta del archivo yt-dlp.exe.
+3. Preferences --> Routes (campos obligatórios):
+* > Downloads: Indicar la carpeta de destino de las descargas.
+* > Scan Files: Indicar la carpeta que se va a escanear.
+4. Preferences --> Options (campos opcionales):
+* > Open when done
+* > Limit Speeed: Permite establecer la velocidad de descarga.
+* > Create .m3u
+4. Save --> Back (retornar a la ventana pricipal).
+
+<img width="1186" height="693" alt="image" src="https://github.com/user-attachments/assets/1f51e15a-5e42-46ee-b2f9-1f50bd47734d" />
+> Panel preferences.
+
+
+> [!NOTE]
+> Para salir de la aplicación, pulsar al botón **Logout**
+
+
+
+
 
