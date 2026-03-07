@@ -63,6 +63,20 @@
 <img width="1186" height="693" alt="image" src="https://github.com/user-attachments/assets/1f51e15a-5e42-46ee-b2f9-1f50bd47734d" />
 > Panel preferences.
 
+### Pasos para realizar una descarga
+
+1. Al pulsar el botón paste se copiará la URL directamente.
+2. Seleccionar el formato:
+* > Video: Permite establecer la calidad (1080, 720, 480).
+* > Audio.
+3. Iniciar la descarga pulsando el botón **Download**.
+4. Si se desea cancelar la descarga pulsar el botón **Stop**
+5. Una vez completada la descarga, si desea reproducir el video descargado, pulsar el botón **Open Last**
+
+[![Ver demo](preview.png)](https://github.com/user-attachments/assets/41e49a62-df9c-4594-9070-345455031423)
+> Realizar descarga.
+
+
 
 > [!NOTE]
 > Para salir de la aplicación, pulsar al botón **Logout**
