@@ -121,11 +121,18 @@ Al seleccionar un elemento de la lista, se mostrará la información del archivo
 > Ver información del archivo descargado.
 
 ### Eliminar archivo
-Al seleccionar un elemento de la lista y pulsar el botón **Delete**.
+Seleccionar un elemento de la lista y pulsar el botón **Delete**.
 Esta acción eliminará el archivo físicamente y ya no será mostrado en la lista.
 
 [![Ver demo](preview.png)](https://github.com/user-attachments/assets/2b20e56a-8354-45f8-a175-76429e6037a0)
 > Eliminar archivo.
+
+### Subir archivo a la API
+Seleccionar un elemento de la lista y pulsar el botón **Upload**.
+Esta acción subirá automáticamente el archivo a la API y mostrará la etiqueta de ubicación **LOCAL+CLOUD**.
+
+[![Ver demo](preview.png)](https://github.com/user-attachments/assets/f89e9824-6f0a-4ba7-926d-fc6d56c8365e)
+> Subir archivo a la API.
 
 
 
