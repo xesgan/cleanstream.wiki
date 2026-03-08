@@ -42,9 +42,9 @@
 [![Ver demo](preview.png)](https://github.com/user-attachments/assets/ce9c27bc-7793-438d-b78f-87ebd68b1453)
 > Acceso mediante email y contraseña.
 
-## Interfaz de usuario
+## Descargar archivos
 
-### Configuración para realizar descargas
+### Antes de descargar
 
 1. Edit --> Preferences.
 <img width="320" height="72" alt="image" src="https://github.com/user-attachments/assets/a7e86cef-819d-4570-9c17-de176abe1b2b" />
@@ -63,7 +63,7 @@
 <img width="1186" height="693" alt="image" src="https://github.com/user-attachments/assets/1f51e15a-5e42-46ee-b2f9-1f50bd47734d" />
 > Panel preferences.
 
-### Pasos para realizar una descarga
+### Realización de la descarga
 
 1. Al pulsar el botón paste se copiará la URL directamente.
 2. Seleccionar el formato:
@@ -75,6 +75,10 @@
 
 [![Ver demo](preview.png)](https://github.com/user-attachments/assets/41e49a62-df9c-4594-9070-345455031423)
 > Realizar descarga.
+
+## Información de la descarga
+
+### Visualización de los datos
 
 
 
