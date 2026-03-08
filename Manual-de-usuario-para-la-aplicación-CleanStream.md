@@ -29,6 +29,8 @@
 [![Ver demo](preview.png)](https://github.com/user-attachments/assets/0673fef6-aeb2-428b-9797-55520da7a3f5)
 > El video muestra como instalar el archivo .jar en el proyecto CleanStream.
 
+***
+
 # Manual de uso
 
 ## Iniciar Sesión 
@@ -42,13 +44,36 @@
 [![Ver demo](preview.png)](https://github.com/user-attachments/assets/ce9c27bc-7793-438d-b78f-87ebd68b1453)
 > Acceso mediante email y contraseña.
 
+## Menú de opciones
+1. File
+* > Logout: Volvemos a la pantalla "Login"
+* > Exit: Cerramos la aplicación por completo.
+<img width="246" height="95" alt="Captura de pantalla 2026-03-08 205249" src="https://github.com/user-attachments/assets/63d937ca-641b-44ea-9516-1f3f82890034" />
+
+2. Edit
+* > Preferences: Permite configurar los parámetros necesarios para realizar descargas.
+<img width="327" height="95" alt="Captura de pantalla 2026-03-08 205254" src="https://github.com/user-attachments/assets/c4c582a2-c2aa-4801-b56e-851790f11f21" />
+
+3. Help
+* > About: Muestra información dela persona encargada de desarrollar la aplicación.
+<img width="320" height="95" alt="Captura de pantalla 2026-03-08 205259" src="https://github.com/user-attachments/assets/884729ab-3a7f-4cb1-9840-418db11c0a52" />
+
+<br>
+
+## Información de la aplicación
+1. Help --> About
+* > Nombre de la aplicación
+* > Versión
+* > Desarrollador
+* > Recursos utilizados
+<img width="406" height="353" alt="image" src="https://github.com/user-attachments/assets/96de3d47-1583-42d4-b5ee-ace5585e5715" />
+
+
 ## Descargar archivos
 
 ### Antes de descargar
 
 1. Edit --> Preferences.
-<img width="320" height="72" alt="image" src="https://github.com/user-attachments/assets/a7e86cef-819d-4570-9c17-de176abe1b2b" />
-
 2. Preferences --> Binaries (campos obligatórios):
 * > yt-dlp: Indicar la ruta del archivo yt-dlp.exe.
 3. Preferences --> Routes (campos obligatórios):
@@ -60,7 +85,7 @@
 * > Create .m3u
 4. Save --> Back (retornar a la ventana pricipal).
 
-<img width="1186" height="693" alt="image" src="https://github.com/user-attachments/assets/1f51e15a-5e42-46ee-b2f9-1f50bd47734d" />
+[![Ver demo](preview.png)](https://github.com/user-attachments/assets/42b2f20c-48f3-4a58-b778-ab8a09fee5f0)
 > Panel preferences.
 
 ### Realización de la descarga
@@ -70,15 +95,37 @@
 * > Video: Permite establecer la calidad (1080, 720, 480).
 * > Audio.
 3. Iniciar la descarga pulsando el botón **Download**.
-4. Si se desea cancelar la descarga pulsar el botón **Stop**
-5. Una vez completada la descarga, si desea reproducir el video descargado, pulsar el botón **Open Last**
+4. Si se desea cancelar la descarga, pulsar el botón **Stop**
+5. Para abrir el archivo, pulsar el botón **Open Last**
 
-[![Ver demo](preview.png)](https://github.com/user-attachments/assets/41e49a62-df9c-4594-9070-345455031423)
+[![Ver demo](preview.png)](https://github.com/user-attachments/assets/aa39d8a0-c44a-4fb3-876a-572439020fc8)
 > Realizar descarga.
 
 ## Información de la descarga
 
 ### Visualización de los datos
+Al seleccionar un elemento de la lista, se mostrará la información del archivo descargado en la tabla.
+- Información disponible:
+* > Nombre
+* > Carpeta de destino
+* > Tamaño
+* > MIME
+* > Extensión
+
+- Opciones extra:
+* > Filtrar por tipo de extensión (Todos/mp4/mp3)
+* > Seleccionar elementos descargados de la última semana.
+
+[![Ver demo](preview.png)](https://github.com/user-attachments/assets/9b1f9db0-a5d1-4c6c-91e7-dc25b41100bd)
+> Ver información del archivo descargado.
+
+### Eliminar archivo
+Al seleccionar un elemento de la lista y pulsar el botón **Delete**.
+Esta acción eliminará el archivo físicamente y ya no será mostrado en la lista.
+
+[![Ver demo](preview.png)](https://github.com/user-attachments/assets/2b20e56a-8354-45f8-a175-76429e6037a0)
+> Eliminar archivo.
+
 
 
 
