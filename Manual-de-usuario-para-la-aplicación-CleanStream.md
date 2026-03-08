@@ -71,19 +71,20 @@
 
 ## Descargar archivos
 
-### Antes de descargar
-
-1. Edit --> Preferences.
-2. Preferences --> Binaries (campos obligatórios):
-* > yt-dlp: Indicar la ruta del archivo yt-dlp.exe.
-3. Preferences --> Routes (campos obligatórios):
-* > Downloads: Indicar la carpeta de destino de las descargas.
-* > Scan Files: Indicar la carpeta que se va a escanear.
-4. Preferences --> Options (campos opcionales):
-* > Open when done
-* > Limit Speeed: Permite establecer la velocidad de descarga.
-* > Create .m3u
-4. Save --> Back (retornar a la ventana pricipal).
+> [!IMPORTANT]
+> Antes de descargar, asegúrate de configurar correctamente las preferencias:
+> 
+> 1. Edit → Preferences
+> 2. Preferences → Binaries (campos obligatorios):
+>    - yt-dlp: Indicar la ruta del archivo yt-dlp.exe
+> 3. Preferences → Routes (campos obligatorios):
+>    - Downloads: carpeta de destino
+>    - Scan Files: carpeta a escanear
+> 4. Preferences → Options (opcionales):
+>    - Open when done
+>    - Limit Speed
+>    - Create .m3u
+> 5. Save → Back para volver a la ventana principal
 
 [![Ver demo](preview.png)](https://github.com/user-attachments/assets/42b2f20c-48f3-4a58-b778-ab8a09fee5f0)
 > Panel preferences.
@@ -125,12 +126,6 @@ Esta acción eliminará el archivo físicamente y ya no será mostrado en la lis
 
 [![Ver demo](preview.png)](https://github.com/user-attachments/assets/2b20e56a-8354-45f8-a175-76429e6037a0)
 > Eliminar archivo.
-
-
-
-
-> [!NOTE]
-> Para salir de la aplicación, pulsar al botón **Logout**
 
 
 
